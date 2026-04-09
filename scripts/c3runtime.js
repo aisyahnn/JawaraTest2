@@ -3148,6 +3148,7 @@ self.C3_ExpressionFuncs = [
 			const v1 = p._GetNode(1).GetVar();
 			return () => (f0() - v1.GetValue());
 		},
+		() => 12,
 		() => 587,
 		() => 588,
 		() => "Game Mulai",
